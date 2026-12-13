@@ -9,7 +9,7 @@ void solve() {
     cin >> s;
 
     ll n = s.length(), ans = 0;
-    vector<int> ps(n);
+    vector<ll> ps(n);
 
     for (int i = 1; i < n; i++) {
         if (s[i] == s[i - 1] && s[i] == 'v') ps[i]++;
